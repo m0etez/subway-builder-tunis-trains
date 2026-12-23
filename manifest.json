@@ -1,0 +1,9 @@
+{
+  "id": "tunis-trains",
+  "name": "Trains de Tunis",
+  "description": "Matériel roulant de Tunis : métro léger (Siemens-Duewag 1985, Alstom Citadis 302 2007), TGM (MAN 1977, CRRC 2028), RFR et banlieue sud (Hyundai Rotem).",
+  "version": "1.0.0",
+  "author": { "name": "m0etez" },
+  "main": "index.js",
+  "dependencies": { "subway-builder": ">=1.8.0" }
+}
